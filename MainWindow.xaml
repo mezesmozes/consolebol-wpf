@@ -1,0 +1,29 @@
+﻿<Window x:Class="SportoloWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Sportolók" Height="450" Width="700">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Button Content="Betöltés"
+                Width="120"
+                Height="30"
+                Click="BtnBetoltes_Click"/>
+
+        <ListBox x:Name="lbSportolok"
+                 Grid.Row="1"
+                 Margin="0,10,0,10"/>
+
+        <TextBlock x:Name="tbAtlag"
+                   Grid.Row="2"
+                   FontSize="16"
+                   FontWeight="Bold"/>
+    </Grid>
+
+</Window>
